@@ -26,3 +26,5 @@ In SASS the width is the following ($i represents the number of days throwgh whi
     $margins: ($i - 1) * 2 * $events-container-padding;
     $event-width: calc( #{$content} + #{$borders} + #{$margins});
 ``` 
+
+**Multi-day elements have fixed height**, otherwise we could have layout problems.
