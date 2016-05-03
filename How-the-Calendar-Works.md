@@ -29,4 +29,4 @@ In SASS the width is the following ($i represents the number of days throwgh whi
 
 ### The different heights problem
 **Multi-day elements have fixed height**, otherwise we could have layout problems like this:
-![The different heights layout problem](https://raw.githubusercontent.com/fourlabsldn/fl-multi-calendar-2/master/demo/layout-problem.png)
+![The different heights layout problem](https://raw.githubusercontent.com/fourlabsldn/fl-multi-calendar-2/master/docs/layout-problem.png)
