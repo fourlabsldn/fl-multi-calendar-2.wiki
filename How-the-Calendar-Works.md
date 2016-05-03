@@ -27,4 +27,6 @@ In SASS the width is the following ($i represents the number of days throwgh whi
     $event-width: calc( #{$content} + #{$borders} + #{$margins});
 ``` 
 
-**Multi-day elements have fixed height**, otherwise we could have layout problems.
+### The different heights problem
+**Multi-day elements have fixed height**, otherwise we could have layout problems like this:
+![The different heights layout problem](https://raw.githubusercontent.com/fourlabsldn/fl-multi-calendar-2/master/demo/layout-problem.png)
