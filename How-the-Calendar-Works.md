@@ -17,6 +17,8 @@ The size of multi-day events is calculated based on three things:
 - Day element's side border width.
 - Any side margin that the event element could have.
 
+**Take this into consideration when changing event measures.**
+
 In SASS the width is the following ($i represents the number of days throwgh which this event is spanning):
 ``` sass
     $content: $i * 100%;
